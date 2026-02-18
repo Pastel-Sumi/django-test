@@ -218,5 +218,5 @@ __marimo__/
 # Text backup files
 *.bak
 
-# Database
+#Database
 *.sqlite3
